@@ -1,0 +1,49 @@
+# Academic References, Standards & Attribution
+
+> **Authorship & Licensing Notice:** All code in **ExoCore** is original Python authored from first principles by **Lazarus Lab AI / Lance Duncan** under the [MIT License](LICENSE). ExoCore contains **zero copied third-party source code**, **zero copyrighted books**, and **zero verbatim research paper bodies**. Built-in Knowledge Vault entries (`exocore/vault_builder.py`) are original, concise 2–4 sentence factual/mathematical reference cards carrying per-entry citations (`canonical_url_or_ref`). Optional bulk importers (`exocore build-vault --ingest-wiki` / `--ingest-arxiv`) ship importer code only; users supplying their own dumps remain responsible for the corresponding dataset licenses (e.g., Wikipedia CC BY-SA 4.0, arXiv metadata/distribution terms).
+
+ExoCore's deterministic engines and architecture draw mathematical inspiration from decades of open computer science, machine learning, physics, and mathematics literature. We gratefully cite the foundational papers, theorems, and open technical standards below.
+
+---
+
+## 1. Machine Learning, Reasoning & Inference Architecture
+
+- **Transformers & Attention:** Vaswani et al. (2017), *Attention Is All You Need*, arXiv:1706.03762.
+- **Residual & Deep Representations:** He et al. (2015), *Deep Residual Learning for Image Recognition*, arXiv:1512.03385.
+- **Joint-Embedding Predictive Architectures (JEPA):** LeCun (2022), *A Path Towards Autonomous Machine Intelligence*; Assran et al. (2023), *Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture (I-JEPA)*, arXiv:2301.08243; Bardes et al. (2024), *V-JEPA*.
+- **Speculative Decoding & Tree Verification:** Leviathan et al. (2023), *Fast Inference from Transformers via Speculative Decoding*, arXiv:2211.17192; Miao et al. (2024), *SpecInfer*, arXiv:2305.09781; Li et al. (2024), *EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees*, arXiv:2406.16858; Cai et al. (2024), *Medusa*, arXiv:2401.10774.
+- **KV-Cache Compression, Prefix Sharing & Memory:** Li et al. (2024), *SnapKV*, arXiv:2404.14469; Zhang et al. (2023), *H2O: Heavy-Hitter Oracle*, arXiv:2306.14048; Zheng et al. (2024), *SGLang / RadixAttention*, arXiv:2312.07104; Gu et al. (2020), *HiPPO: Recurrent Memory with Optimal Polynomial Projections*, arXiv:2008.07669; Behrouz et al. (2024), *Titans: Learning to Memorize at Test Time*, arXiv:2501.00663.
+- **Constrained Decoding:** Dong et al. (2024), *XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models*, arXiv:2411.15100.
+- **Test-Time Compute, Verification & Search:** Snell et al. (2024), *Scaling LLM Test-Time Compute Optimally*, arXiv:2408.03314; Guan et al. (2025), *rStar-Math*, arXiv:2501.04519; Shao et al. (2024), *DeepSeekMath / GRPO*, arXiv:2402.03300.
+- **Low-Rank Adaptation & Null-Space Model Editing:** Hu et al. (2021), *LoRA: Low-Rank Adaptation of Large Language Models*, arXiv:2106.09685; Fang et al. (2024), *AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models*, arXiv:2410.02355.
+- **Software Engineering & Program Analysis:** Jimenez et al. (2024), *SWE-bench*, arXiv:2310.06770; Yang et al. (2024), *SWE-agent*, arXiv:2405.15793; Cousot & Cousot (1977), *Abstract Interpretation*.
+- **Agent Rollout Forensics, Self-Evolving Harnesses & Long-Horizon Synthesis:** NVIDIA AutoFA (2026); Fang et al. (2026), *From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (RHE)*, arXiv:2612.33053; KlingAI Research (2026), *SearchEvo: Harness Evolution via Recursive Self-Improvement*; MemDirector (2026), *Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management*; NVIDIA Skill2Env (2026), arXiv:2612.31936; Huawei Noah's Ark Lab (2026), *Recursive Task Evolution*, arXiv:2612.10994; Tencent Hy Team (2026), *Web2LongTraj*, arXiv:2612.29491; Scaling Ladder + Item Response Theory (2026), arXiv:2612.36051; Meta FAIR (2026), *e-means* EMA Mini-Batch K-Means.
+- **Looped-LLM KV Efficiency & Long-Context Scheduling:** StrideKV (2026), arXiv:2612.35527; Zhou et al. (2026), *OmegaLoop: Towards Scalable Deep Looping in Language Models*; *BeNice!* KV-Sharing in Looped Language Models (2026); *WhiteMatter* Cross-Depth Attention (ICLR 2027).
+- **AI Security, Formal Verification Integrity & Scientific Grounding:** *Malicious Thoughts: Compiling Malware into Language Models without Training* (2026), arXiv:2612.26854; *CryptoCTBench* Constant-Time ML-KEM (FIPS 203) & Ascon (SP 800-232) Evaluation (2026); *CyberPlayground* (2026), arXiv:2612.18102; Stanford *ARTEMIS* (2025), arXiv:2512.09882; *Refuto* Lean 4 Metamathematical Auditor (2026), arXiv:2612.29792; *A Problem-Level View of Perturbation Robustness Prediction in AIMO* (2026), arXiv:2612.31614; *Shannon's Ruler: Measuring Learnable Structure in Data* (2026), arXiv:2612.32776; *Is Human Mathematics Learnable Because It Is Compressible?* (2026), arXiv:2612.31380; Eisert et al. (2026), *Linear-Gate Approximate Quantum Fourier Transform*, arXiv:2612.35432.
+
+---
+
+## 2. Mathematics, Geometry, Uncertainty & Cryptography
+
+- **Stiefel Manifold & Orthogonal Signal Routing:** Edelman, Arias & Smith (1998), *The Geometry of Algorithms with Orthogonality Constraints*, SIAM J. Matrix Anal. Appl.
+- **Cellular Sheaves & Harmonic Consensus:** Hansen & Ghrist (2019), *Toward a Spectral Theory of Cellular Sheaves*, J. Appl. Comput. Topol., arXiv:1808.01513.
+- **Distribution-Free Split-Conformal Calibration:** Vovk, Gammerman & Shafer (2005), *Algorithmic Learning in a Random World*; Angelopoulos & Bates (2021), *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification*, arXiv:2107.07511.
+- **Reciprocal Rank Fusion (RRF) & BM25:** Cormack, Clarke & Buettcher (2009), *Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods*, SIGIR 2009; Robertson & Zaragoza (2009), *The Probabilistic Relevance Framework: BM25 and Beyond*.
+- **Cryptographic Provenance & Merkle Trees:** Laurie, Langley & Kasper (2013), *Certificate Transparency (RFC 6962)*, IETF.
+- **Demographic & Inequality Indices:** Duncan & Duncan (1955), *A Methodological Analysis of Segregation Indexes*, Am. Sociol. Rev.; Gini (1912); Atkinson (1970); Theil (1967).
+
+---
+
+## 3. Open File Formats, Standards & Domain Data Specifications
+
+- **GGUF Binary Header Specification:** Open GGUF v2/v3 tensor container header layout (parsed strictly via Python `struct` in `exocore/engines/signal_manifold_bus.py`).
+- **3D Scene, CAD, EDA, UI & Media Specifications:** Alliance for OpenUSD (AOUSD) ASCII `.usda` scene graph grammar; Khronos Group glTF 2.0 JSON specification; ISO 10303-21 STEP AP214; Wavefront OBJ & ASCII STL; OpenSCAD parametric grammar; AutoCAD R12 DXF; KiCad S-expression PCB/schematic grammar & IPC-2221 trace ampacity guidelines; W3C WCAG 2.1 contrast specification & W3C Design Tokens Community Group format; Björn Ottosson OKLab/OKLCH perceptual color space (2020); Google Chrome Baseline / Modern Web Guidance (2026); A2UI declarative component surface architecture; FFmpeg filtergraph command syntax; standard ComfyUI node-graph JSON schema (data-format compilation only — zero third-party code included).
+- **Architecture, Materials & Biomedical Engineering Standards:** Ashby (2011), *Materials Selection in Mechanical Design* (Ashby performance indices & Pareto frontiers); CSI MasterFormat construction divisions; ASHRAE Fundamentals envelope/thermal loads; IBC 2021 egress & ADA accessibility guidelines; ASCE 7 Equivalent Lateral Force seismic base shear; ISO 10993 biocompatibility & ASTM F2503 MRI safety classification; Rowland & Tozer, *Clinical Pharmacokinetics and Pharmacodynamics* (multi-compartment RK4 PK & Hill $E_{\max}$ PD).
+- **Formal Verification & Proof Assistants:** de Moura & Ullrich (2021), *The Lean 4 Theorem Prover and Programming Language*; SMT-LIB v2 standard.
+- **Physical, Chemical & Engineering Constants:** CODATA Recommended Values of the Fundamental Physical Constants (NIST); IUPAC Standard Atomic Weights & Periodic Table; IEEE 754 Floating-Point Arithmetic; public textbook equations across physics, chemistry, biology, control theory, thermodynamics, and engineering (each cited individually inside `exocore/vault_builder.py`).
+- **Additional Systems, Geometry & Verification Research References:**
+  - Chaohao Yang, Jin Hong Moon & Anand Bhattad, *ConvNets Beat Transformers in Parameter-Matched Looped Vision Models* (`arXiv:2612.37755`, 2026) — receptive-field & FLOP models in `runtime_promptcache_loop_roofline`.
+  - Prime Intellect, *INTELLECT-4 Technical Report / Prime-RL* (`arXiv:2612.35428v2`, 2026); OpenPipe ART / RULER GRPO; Anthropic Multi-Agent Governance research; *Decision Assistants* (`arXiv:2612.37771v1`, 2026) — algorithmic models in `primerl_ruler_antiswarm_governor`.
+  - R. Thomas McCoy, Paul Soulos, Tal Linzen & Paul Smolensky, *The Emergent Symbolic Structure of Artificial Neural Networks* (DISCOVER Tensor Product Representations, `arXiv:2608.29530`, 2026); Marco Fronzi, *Uniqueness of Shallow Kolmogorov-Arnold Networks* (`arXiv:2612.38050v1`, 2026); curved Riemannian Action-JEPA latent geometry — implemented in `riemannian_jepa_discover_tpr_kan`.
+  - Our Goldbach, *Massively Collaborative Mathematics in the AI Era* (`arXiv:2612.38135`, 2026); CSU-JPG *LabAtlas*; Keen Technologies *GMAtari* (`arXiv:2612.29626v2`, 2026); PRNG & Year-2038 signed Int32 timestamp verification — implemented in `scintegrity_goldbach_y2038_labatlas`.
+  - Transcranial functional ultrasound (fUS) skull-attenuation & phased-array time-reversal acoustics (inspired by `twsim` & FDA acoustic safety indices) and zero-cloud local multi-repo SQLite WAL CodeGraph indexing (inspired by `SpannerCG`) — implemented in `ultrasound_bci_multirepo_codegraph`.

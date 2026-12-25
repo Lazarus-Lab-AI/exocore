@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private Reporting)
+    url: https://github.com/Lazarus-Lab-AI/exocore/security/advisories/new
+    about: Report security issues privately instead of opening a public issue (see SECURITY.md).
+  - name: Extending ExoCore with Zero-Fork Plugins
+    url: https://github.com/Lazarus-Lab-AI/exocore/blob/main/EXTENDING.md
+    about: Add custom engines in 60 seconds via exocore scaffold-engine and --plugin-dir without forking.
+  - name: 25+ Agent, IDE & LLM Integrations Guide
+    url: https://github.com/Lazarus-Lab-AI/exocore/blob/main/docs/INTEGRATIONS.md
+    about: Copy-paste setup configs for Antigravity, Claude Code, Codex CLI, Cursor, OpenCode, Ollama, vLLM, and more.
